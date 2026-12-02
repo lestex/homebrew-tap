@@ -1,6 +1,6 @@
 cask "agenttray" do
-  version "0.7.0"
-  sha256 "ba0752350c928d6651ff1d5cddc178f2eb888cf5617c61d10778b010323aec39"
+  version "0.7.1"
+  sha256 "c8ae572d4e274eda9861dc67a2b591786b36859fa312becee8866319acad18ba"
 
   url "https://github.com/lestex/agenttray/releases/download/v#{version}/AgentTray-v#{version}.dmg"
   name "AgentTray"
